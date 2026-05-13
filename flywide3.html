@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | FLY WIDE</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap">
+    <style>
+        :root { --bg: #ffffff; --text: #1d1d1f; --secondary: #86868b; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        nav { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: rgba(255,255,255,0.8); backdrop-filter: blur(20px); z-index: 1000; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--text); text-decoration: none; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.9rem; }
+        
+        .about-hero { padding: 150px 8% 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-hero h1 { font-size: 3.5rem; letter-spacing: -2px; margin-bottom: 20px; }
+        .about-hero p { font-size: 1.1rem; color: var(--secondary); margin-bottom: 20px; line-height: 1.8; }
+        .about-hero img { width: 100%; border-radius: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        
+        @media (max-width: 768px) { .about-hero { grid-template-columns: 1fr; text-align: center; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FLY WIDE</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="about-hero">
+        <div>
+            <h1>Our Mission</h1>
+            <p>Founded in 2015, FLY WIDE was born out of a passion for authentic travel. We believe that traveling is not just about seeing new places, but about gaining new perspectives.</p>
+            <p>We work with local experts across 100+ countries to ensure your trip is sustainable, respectful, and absolutely unforgettable.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1000" alt="About">
+    </div>
+</body>
+</html>

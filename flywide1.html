@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLY WIDE | Home</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap">
+    <style>
+        /* Shared Styles */
+        :root { --bg: #ffffff; --text: #1d1d1f; --accent: #0071e3; --secondary: #86868b; --card: 22px; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.5; overflow-x: hidden; }
+        nav { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: rgba(255,255,255,0.8); backdrop-filter: blur(20px); z-index: 1000; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500; transition: 0.2s; }
+        .nav-links a:hover { opacity: 0.6; }
+        .btn-book { background: var(--text); color: white !important; padding: 8px 20px; border-radius: 50px; }
+
+        /* Hero */
+        .hero { height: 100vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1436491865332-7a61a109c0f3?auto=format&fit=crop&q=80&w=2070'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 700; letter-spacing: -3px; }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 30px; }
+        .cta-btn { background: white; color: black; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        .cta-btn:hover { transform: scale(1.05); }
+
+        footer { background: black; color: white; padding: 80px 8% 40px; margin-top: 50px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 50px; opacity: 0.8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .nav-links { display: none; } .footer-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FLY WIDE</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="contact.html" class="btn-book">Book Now</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Travel Beyond.</h1>
+        <p>Experience the world's most beautiful destinations with bespoke itineraries designed just for you.</p>
+        <a href="destinations.html" class="cta-btn">View Destinations</a>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div><h3>FLY WIDE</h3><p>Redefining global travel since 2015.</p></div>
+            <div><h4>Links</h4><p><a href="about.html" style="color:white">Our Story</a></p><p>Careers</p></div>
+            <div><h4>Contact</h4><p>info@flywide.com</p><p>+1 234 567 890</p></div>
+        </div>
+    </footer>
+</body>
+</html>

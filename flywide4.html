@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | FLY WIDE</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap">
+    <style>
+        :root { --bg: #f5f5f7; --text: #1d1d1f; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        nav { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; background: rgba(255,255,255,0.8); backdrop-filter: blur(20px); z-index: 1000; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: #000; text-decoration: none; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { text-decoration: none; color: #000; font-size: 0.9rem; }
+
+        .contact-container { padding: 150px 8%; max-width: 800px; margin: 0 auto; }
+        .contact-card { background: white; padding: 50px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        h2 { font-size: 2.5rem; margin-bottom: 30px; text-align: center; }
+        form { display: grid; gap: 20px; }
+        input, textarea { width: 100%; padding: 15px; border-radius: 12px; border: 1px solid #ddd; font-size: 1rem; outline: none; }
+        input:focus { border-color: #0071e3; }
+        button { background: #0071e3; color: white; padding: 15px; border: none; border-radius: 12px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #005bb5; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FLY WIDE</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="contact-container">
+        <div class="contact-card">
+            <h2>Plan Your Trip</h2>
+            <form action="#">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Desired Destination">
+                <textarea rows="5" placeholder="Tell us about your dream trip..."></textarea>
+                <button type="submit">Send Inquiry</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
